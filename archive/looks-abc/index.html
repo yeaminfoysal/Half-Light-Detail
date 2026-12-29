@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-US" data-look="candy">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Half Light Detail | Paint correction and ceramic coating in Scottsdale, AZ</title>
+  <meta name="description" content="Paint correction, ceramic coating and full details in our Scottsdale studio or your driveway. See your price by vehicle size before you book." />
+  <meta name="theme-color" content="#0b100f" />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script>{const l=new URLSearchParams(location.search).get('look');document.documentElement.classList.add('js');document.documentElement.dataset.look=['candy','daylight','sunset'].includes(l)?l:'candy'}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="bay" id="top">
+    <div class="backdrop" aria-hidden="true">
+      <div class="sun"></div>
+      <svg class="range" viewBox="0 0 1440 220" preserveAspectRatio="none">
+        <path class="far" d="M0 220V128c70-8 118-30 176-34 70-4 96 22 168 20 62-2 92-46 150-58 34-6 52 10 74 12 30 2 44-30 78-34 58-6 86 44 132 66 60 28 124 6 196 14 86 10 130 44 220 40 92-4 146-34 246-30v96z"/>
+        <path class="near" d="M0 220v-40c96-20 150 8 236 4 120-6 172-34 292-26 104 8 150 34 262 30 130-6 196-44 316-40 118 4 210 36 334 26v46z"/>
+      </svg>
+      <div class="ground"></div>
+    </div>
+    <div class="hush" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="Half Light Detail, home">
+        <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><path d="M14 2a12 12 0 0 0 0 24z" fill="currentColor"/><circle cx="14" cy="14" r="11.25" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span>Half Light Detail</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#work">The work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#area">Service area</a>
+      </nav>
+      <a class="nav-phone" href="tel:+14805550142">(480) 555-0142</a>
+    </header>
+
+    <main id="main" class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title"><span class="h-a">Your paint looks clean.</span> <span class="h-b">Put <i>a light</i> <i>on it.</i></span></h1>
+      <div class="pitch">
+        <p class="lede">Swirl marks hide until the light hits them right. We polish them out, seal the paint and bring the interior back, in our Scottsdale studio or your driveway.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#pricing">Build my quote</a>
+          <a class="link" href="tel:+14805550142">Call us</a>
+        </div>
+      </div>
+      <dl class="hero-prices">
+        <div><dt>Wash and protect</dt><dd>from $200</dd></div>
+        <div><dt>Interior detail</dt><dd>from $400</dd></div>
+        <div><dt>Ceramic coating</dt><dd>from $900</dd></div>
+      </dl>
+    </main>
+
+    <canvas id="bay" aria-hidden="true"></canvas>
+    <div class="lamp" aria-hidden="true"><span class="lamp-ring"></span><span class="lamp-label">Drag to polish</span></div>
+  </div>
+
+  <!-- Comparison switcher: remove once a look is chosen. -->
+  <nav class="looks" aria-label="Compare looks">
+    <a href="?look=candy" data-id="candy">A</a><a href="?look=daylight" data-id="daylight">B</a><a href="?look=sunset" data-id="sunset">C</a>
+  </nav>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

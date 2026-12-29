@@ -1,0 +1,23 @@
+:root {
+  --horizon: 66svh;
+  --t-lede: clamp(1.0625rem, 0.98rem + 0.3vw, 1.25rem);
+  --t-small: 0.875rem;
+  --gutter: clamp(1.25rem, 3.4vw, 3.5rem);
+  --nav-h: 4.75rem;
+  --out: cubic-bezier(0.2, 0.75, 0.2, 1);
+}
+:root[data-look='candy'] {
+  --page: #e4210d; --text: #fff; --soft: #ffe1e8; --head: #ffc9d8;
+  --act: #ffd3df; --on-act: #3d0303; --act-hover: #fff; --mark: #ffd3df; --hush: #4a0300;
+  --font: 'Instrument Sans Variable', 'Helvetica Neue', Arial, sans-serif; --display: 'Anton', Impact, sans-serif;
+}
+:root[data-look='daylight'] {
+  --page: #f1f1ee; --text: #0c1230; --soft: #434a68; --head: #0b2fc0;
+  --act: #0b2fc0; --on-act: #fff; --act-hover: #0a2391; --mark: #ffd400; --hush: #2b3a78; --hush-by: 0.2;
+  --font: 'Instrument Sans Variable', 'Helvetica Neue', Arial, sans-serif; --display: 'Bodoni Moda Variable', 'Bodoni MT', Didot, serif;
+}
+:root[data-look='sunset'] {
+  --page: #17110f; --text: #fff4e2; --soft: #e9cdb6; --head: #fff0d6;
+  --act: #ff7a3d; --on-act: #200a02; --act-hover: #ff9560; --mark: #ffe2b0; --hush: #0b1418;
+  --font: 'Familjen Grotesk Variable', 'Helvetica Neue', Arial, sans-serif; --display: 'Shrikhand', 'Cooper Black', Georgia, serif;
+}

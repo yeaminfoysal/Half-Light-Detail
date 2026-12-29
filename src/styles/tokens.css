@@ -1,0 +1,34 @@
+:root {
+  --bay: #0b100f;
+  --bay-2: #131b19;
+  --studio: #e4e8e6;
+  --cove: #f6f8f7;
+  --ink: #14201c;
+  --ink-soft: #4a5a54;
+  --line: #c3cbc7;
+  --paint: #0c4a37;
+  --paint-deep: #08352a;
+  --tape: #e6b12f;
+  --tape-hi: #f3c44f;
+  --alert: #9c2f16;
+
+  --on-bay: #f1f5f3;
+  --on-bay-soft: #a9b6b1;
+  --on-bay-dim: #84988f;
+  --bay-line: rgb(238 243 241 / 0.17);
+
+  --font: 'Instrument Sans Variable', 'Helvetica Neue', Arial, sans-serif;
+  --display: 'Bricolage Grotesque Variable', 'Instrument Sans Variable', 'Arial Narrow', sans-serif;
+
+  --t-hero: clamp(3.5rem, min(7.7vw, 13.4vh), 8.25rem);
+  --t-h2: clamp(2.5rem, 1.4rem + 3.7vw, 5rem);
+  --t-h3: clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem);
+  --t-lede: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  --t-small: 0.875rem;
+
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --band: clamp(5rem, 11vw, 9.5rem);
+  --nav-h: 4.5rem;
+  --radius: 6px;
+  --out: cubic-bezier(0.2, 0.75, 0.2, 1);
+}

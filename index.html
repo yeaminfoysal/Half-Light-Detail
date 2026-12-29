@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Half Light Detail | Paint correction and ceramic coating in Scottsdale, AZ</title>
+  <meta name="description" content="Paint correction, ceramic coating and full details in our Scottsdale studio or your driveway. See your price by vehicle size before you book." />
+  <meta name="theme-color" content="#0b100f" />
+  <meta name="robots" content="noindex" />
+  <link rel="preload" href="/src/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Half Light Detail, home">
+      <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><path d="M14 2a12 12 0 0 0 0 24z" fill="currentColor"/><circle cx="14" cy="14" r="11.25" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      <span>Half Light Detail</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#work">The work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service area</a>
+    </nav>
+    <a class="nav-phone" href="tel:+14805550142">(480) 555-0142</a>
+  </header>
+
+  <main id="main">
+    <div class="bay" id="top">
+      <div class="bay-view">
+        <canvas id="bay" aria-hidden="true"></canvas>
+        <div class="lamp" aria-hidden="true"><span class="lamp-ring"></span><span class="lamp-label tape">Drag to polish</span></div>
+      </div>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title"><span>Your paint looks clean.</span> <b>Put a light on&nbsp;it.</b></h1>
+          <p class="lede">Swirl marks hide until the light hits them right. We polish them out, seal the paint and bring the interior back, in our Scottsdale studio or your driveway.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#pricing">Build my quote</a>
+            <a class="link" href="tel:+14805550142">Call (480) 555-0142</a>
+          </div>
+        </div>
+        <dl class="hero-prices">
+          <div><dt>Wash and protect</dt><dd>from $200</dd></div>
+          <div><dt>Interior detail</dt><dd>from $400</dd></div>
+          <div><dt>Ceramic coating</dt><dd>from $900</dd></div>
+        </dl>
+      </section>
+
+      <section class="work" id="work" aria-label="The work">
+        <article class="step"><div class="step-copy">
+          <h2>Paint correction</h2>
+          <p>We machine-polish the scratches out instead of filling them in. Watch the ceiling lights in the paint: smeared where we haven't been, sharp where we have.</p>
+          <dl class="facts"><div><dt>Time</dt><dd>6 to 12 hours</dd></div><div><dt>Price</dt><dd>included with every coating</dd></div></dl>
+        </div></article>
+        <article class="step"><div class="step-copy">
+          <h2>Ceramic coating</h2>
+          <p>A hard, clear layer bonds to the corrected paint. Water stands up in beads and rolls off, and it takes the desert dust along.</p>
+          <dl class="facts"><div><dt>Lasts</dt><dd>up to 5 years</dd></div><div><dt>Price</dt><dd>from $900</dd></div></dl>
+        </div></article>
+        <article class="step"><div class="step-copy">
+          <h2>Interior detail</h2>
+          <p>Leather cleaned and fed, carpets extracted, and every vent, seam and stitch brushed out by hand.</p>
+          <dl class="facts"><div><dt>Time</dt><dd>4 to 6 hours</dd></div><div><dt>Price</dt><dd>from $400</dd></div></dl>
+        </div></article>
+        <article class="step"><div class="step-copy">
+          <h2>Then we turn the lights&nbsp;on</h2>
+          <p>You check the car under the same ceiling we worked under, with our lamp in your hand. If you find a mark we missed, the car stays until it's gone.</p>
+          <a class="btn" href="#pricing">Build my quote</a>
+        </div></article>
+      </section>
+    </div>
+
+    <section class="pricing on-light" id="pricing" aria-labelledby="pricing-title">
+      <div class="head">
+        <h2 id="pricing-title">Price it yourself</h2>
+        <p>Pick your car and what it needs. The number on the job sheet is the number we quote, unless the paint has a surprise for us both.</p>
+      </div>
+      <div class="quote">
+        <form class="picker" aria-label="Quote options">
+          <fieldset class="sizes">
+            <legend>Your car</legend>
+            <svg class="car" viewBox="0 0 640 196" aria-hidden="true">
+              <ellipse class="car-shadow" cx="320" cy="187" rx="300" ry="7"/>
+              <path class="car-body"/><path class="car-glass"/><path class="car-pillar"/>
+              <g class="wheel-a"><circle class="arch" r="40"/><circle class="tire" r="34"/><circle class="rim" r="21"/><circle class="hub" r="6"/></g>
+              <g class="wheel-b"><circle class="arch" r="40"/><circle class="tire" r="34"/><circle class="rim" r="21"/><circle class="hub" r="6"/></g>
+            </svg>
+            <div class="segments"><label><input type="radio" name="size" value="coupe"><span>Coupe</span></label><label><input type="radio" name="size" value="sedan" checked><span>Sedan</span></label><label><input type="radio" name="size" value="suv"><span>SUV</span></label><label><input type="radio" name="size" value="truck"><span>Truck</span></label></div>
+          </fieldset>
+          <fieldset class="packs">
+            <legend>What it needs</legend>
+            <label class="pack"><input type="radio" name="package" value="wash"><span class="pack-body"><span class="pack-top"><b>Wash and protect</b><span class="num" data-price="wash">$215</span></span><span class="pack-text">Hand wash, clay, wheels, glass and a sealant that lasts about six months.</span></span></label>
+            <label class="pack"><input type="radio" name="package" value="interior"><span class="pack-body"><span class="pack-top"><b>Interior detail</b><span class="num" data-price="interior">$430</span></span><span class="pack-text">Leather and plastics cleaned and conditioned, carpets extracted, vents and seams by hand.</span></span></label>
+            <label class="pack"><input type="radio" name="package" value="ceramic" checked><span class="pack-body"><span class="pack-top"><b>Ceramic coating</b><span class="num" data-price="ceramic">$1,050</span></span><span class="pack-text">Two-stage paint correction first, then a coating that lasts up to five years.</span></span></label>
+          </fieldset>
+          <fieldset class="extras">
+            <legend>Add to it</legend>
+            <label class="extra"><input type="checkbox" name="extra" value="pet"><span>Pet hair removal</span><span class="extra-price">+$90</span></label>
+            <label class="extra"><input type="checkbox" name="extra" value="lights"><span>Headlight restoration</span><span class="extra-price">+$120</span></label>
+            <label class="extra"><input type="checkbox" name="extra" value="engine"><span>Engine bay clean</span><span class="extra-price">+$85</span></label>
+            <label class="extra"><input type="checkbox" name="extra" value="wheels"><span>Wheels off, coated</span><span class="extra-price">+$260</span></label>
+          </fieldset>
+        </form>
+
+        <aside class="sheet" aria-label="Your job sheet">
+          <span class="tape sheet-tape">Job sheet</span>
+          <ul class="lines"><li><span>Ceramic coating, Sedan</span><span>$1,050</span></li></ul>
+          <p class="total num" aria-hidden="true">$1,050</p>
+          <p class="vh total-sr" aria-live="polite">Estimated total $1,050</p>
+          <p class="ready">Ready in 2 days</p>
+          <form class="request" novalidate>
+            <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error"><p class="error" id="name-error"></p></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="phone-error"><p class="error" id="phone-error"></p></div>
+            <div class="field"><label for="zip">ZIP code</label><input id="zip" name="zip" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code" aria-describedby="zip-error"><p class="error" id="zip-error"></p></div>
+            <div class="field"><label for="day">When</label><select id="day" name="day"><option>Early this week</option><option>Late this week</option><option selected>Next week</option><option>No rush</option></select></div>
+            <button class="btn" type="submit">Request this quote</button>
+            <p class="fine">No deposit. We text back within one working day.</p>
+          </form>
+          <div class="sent" tabindex="-1" hidden>
+            <h3>Got it.</h3><p></p>
+            <p class="fine">This is a sample page, so nothing was sent.</p>
+            <button class="again" type="button">Change my quote</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="split" aria-labelledby="split-title">
+      <div class="split-head">
+        <h2 id="split-title">Half done, on purpose</h2>
+        <p class="split-note">Black door after ten years of automatic car washes. Drag the tape.</p>
+        <div class="segments" role="radiogroup" aria-label="Choose a before and after">
+          <label><input type="radio" name="job" value="truck" checked data-note="Black door after ten years of automatic car washes. Drag the tape." data-before="Black pickup truck under an inspection lamp, its door covered in rings of swirl marks" data-after="The same truck after paint correction, the door a clean black mirror with one sharp point of light"><span>Truck</span></label>
+          <label><input type="radio" name="job" value="suv" data-note="Red quarter panel, washed with a dirty mitt for one summer. Drag the tape." data-before="Red SUV under an inspection lamp, its rear quarter hazy with swirl marks" data-after="The same SUV after paint correction, ceiling lights reflecting sharply along its side"><span>SUV</span></label>
+          <label><input type="radio" name="job" value="interior" data-note="Two kids, one spilled coffee and a muddy boot. Drag the tape." data-before="Car interior with grimy tan leather, a coffee ring on the seat, dust and a muddy boot print" data-after="The same interior after cleaning, with even tan leather and a clean floor mat"><span>Interior</span></label>
+        </div>
+      </div>
+      <div class="split-frame">
+        <img src="/img/pair-truck-after.webp" width="1600" height="900" loading="lazy" alt="The same truck after paint correction, the door a clean black mirror with one sharp point of light">
+        <img class="split-before" src="/img/pair-truck-before.webp" width="1600" height="900" loading="lazy" alt="Black pickup truck under an inspection lamp, its door covered in rings of swirl marks">
+        <span class="split-line" aria-hidden="true"></span>
+        <span class="tape split-tag split-tag-a" aria-hidden="true">Before</span><span class="tape split-tag split-tag-b" aria-hidden="true">After</span>
+        <input class="split-range" type="range" min="2" max="98" value="50" aria-label="Move the tape between before and after">
+      </div>
+    </section>
+
+    <section class="process on-light" aria-labelledby="process-title">
+      <h2 id="process-title">How it goes</h2>
+      <ol>
+        <li><span class="when">Today</span><h3>You price it</h3><p>Build the quote above or send three photos of the paint. We text back a firm price and two open days.</p></li>
+        <li><span class="when">Your day</span><h3>We take the car</h3><p>Drop it at the studio by 8:30, or we come to your driveway with our own water and power.</p></li>
+        <li><span class="when">Handover</span><h3>You inspect it</h3><p>Lights on, lamp in your hand. You pay after you've looked, not before.</p></li>
+      </ol>
+    </section>
+
+    <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+      <h2 id="reviews-title">From people who looked closely</h2>
+      <div class="review-grid">
+        <figure class="review-lead"><blockquote>I bought it new and thought the paint was fine. They handed me the lamp and I went quiet. Two days later I kept walking around the car looking for one scratch.</blockquote><figcaption><b>Marcus T.</b> Black Camaro, ceramic coating</figcaption></figure>
+        <figure><blockquote>Two kids and a golden retriever. I had given up on that back seat.</blockquote><figcaption><b>Dana R.</b> Tahoe, interior detail</figcaption></figure>
+        <figure><blockquote>The price on the site was the price I paid. That alone was worth the drive.</blockquote><figcaption><b>Luis G.</b> F-150, wash and protect</figcaption></figure>
+      </div>
+      <p class="fine">Sample reviews, written for this design. Replace them with real ones before launch.</p>
+    </section>
+
+    <section class="area on-light" id="area" aria-labelledby="area-title">
+      <div class="area-copy">
+        <h2 id="area-title">Do we come to you?</h2>
+        <form class="zip" novalidate>
+          <label for="area-zip">Your ZIP code</label>
+          <div class="zip-row"><input id="area-zip" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="85255"><button class="btn" type="submit">Check</button></div>
+        </form>
+        <div class="zip-answer" aria-live="polite"><h3>The studio is in north Scottsdale.</h3><p>Driveway visits are free inside the first ring, $35 in the second and $60 in the third.</p></div>
+      </div>
+      <svg class="map" viewBox="-250 -232 500 464" role="img" aria-label="Map of towns around the Scottsdale studio in three driving rings">
+        <circle class="ring r3" r="226"/><circle class="ring r2" r="168"/><circle class="ring r1" r="106"/><g class="map-towns"></g>
+      </svg>
+    </section>
+
+    <section class="faq on-light" aria-labelledby="faq-title">
+      <h2 id="faq-title">Before you book</h2>
+      <div>
+        <details><summary>How long does a ceramic coating last?</summary><p>Up to five years with a normal wash routine. Automatic brush washes shorten that, so we show you how to wash it when you pick the car up.</p></details>
+        <details><summary>Will the scratches come back?</summary><p>The ones we remove are gone, because we level the clear coat instead of filling it. New ones come from washing with dirty towels or brushes.</p></details>
+        <details><summary>Is a scratch I can feel with a fingernail fixable?</summary><p>Usually not by polishing alone. If your nail catches, the scratch is through the clear coat. We will tell you before we start and point you to a painter we trust.</p></details>
+        <details><summary>What happens if it rains or hits 110 degrees?</summary><p>Driveway visits move to the next open day at no charge, or we do the work at the studio instead.</p></details>
+        <details><summary>What if I need to cancel?</summary><p>Text us by noon the day before. There is no deposit, so there is nothing to refund.</p></details>
+      </div>
+    </section>
+
+    <section class="close" aria-labelledby="close-title">
+      <img src="/img/close.webp" width="1800" height="900" loading="lazy" alt="">
+      <h2 id="close-title">Bring it in. We'll hold the&nbsp;lamp.</h2>
+      <div class="hero-actions"><a class="btn" href="#pricing">Build my quote</a><a class="link" href="tel:+14805550142">Call (480) 555-0142</a></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a class="brand" href="#top" aria-label="Half Light Detail, back to top"><svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><path d="M14 2a12 12 0 0 0 0 24z" fill="currentColor"/><circle cx="14" cy="14" r="11.25" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Half Light Detail</span></a>
+    <address>15220 N Sample Rd, Scottsdale, AZ<br>Monday to Saturday, 8 to 6</address>
+    <p class="fine">Sample business for a design demo. The truck, SUV and interior photos were made with AI and the wear was painted on, so replace them with real jobs before launch. 3D car based on <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">CarConcept</a>, © 2024 Darmstadt Graphics Group GmbH, by Eric Chadwick, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Recolored, with logos removed.</p>
+    <nav class="foot-links" aria-label="Footer"><a href="#work">The work</a><a href="#pricing">Pricing</a><a href="#reviews">Reviews</a><a href="#area">Service area</a></nav>
+  </footer>
+
+  <nav class="dock" aria-label="Quick contact"><a href="tel:+14805550142">Call</a><a href="sms:+14805550142">Text</a><a class="dock-main" href="#pricing">Build my quote</a></nav>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+/* Made by tools/fonts.mjs from Bricolage Grotesque and Instrument Sans, both under the SIL Open Font License 1.1. */
+@font-face { font-family: 'Bricolage Grotesque Variable'; font-weight: 650 750; font-stretch: 88% 92%; font-display: swap; src: url('../fonts/bricolage.woff2') format('woff2'); }
+@font-face { font-family: 'Instrument Sans Variable'; font-weight: 400 700; font-display: swap; src: url('../fonts/instrument.woff2') format('woff2'); }

@@ -1,0 +1,20 @@
+# npm install diye abar toiri hoy
+node_modules/
+
+# npm run build diye abar toiri hoy
+dist/
+
+# Vite er cache ar log
+.vite/
+*.log
+*.tsbuildinfo
+
+# Gopon tottho
+.env
+.env.*
+!.env.example
+
+# Nijer computer er setting
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

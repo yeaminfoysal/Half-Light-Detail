@@ -1,0 +1,39 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { margin: 0; background: var(--bay); color: var(--on-bay); font: 400 1rem / 1.55 var(--font); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+h1, h2, h3, p, dl, dd, ol, ul, figure, blockquote, fieldset { margin: 0; padding: 0; border: 0; }
+ol, ul { list-style: none; }
+h1, h2, h3, .num { font-family: var(--display); font-stretch: 90%; }
+h2 { font-size: var(--t-h2); font-weight: 720; line-height: 0.94; letter-spacing: -0.024em; text-wrap: balance; }
+h3 { font-size: var(--t-h3); font-weight: 680; line-height: 1.1; letter-spacing: -0.015em; }
+a { color: inherit; }
+button, input, select { font: inherit; color: inherit; }
+canvas, img, svg { display: block; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2.5px solid var(--focus, var(--tape)); outline-offset: 4px; border-radius: 3px; }
+.on-light { --focus: var(--paint); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: var(--gutter); top: -4rem; z-index: 40; background: var(--tape); color: var(--ink); padding: 0.6rem 1rem; }
+.skip:focus { top: 0.75rem; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 3.5rem; padding: 0 1.75rem; border: 0; cursor: pointer;
+  background: var(--tape); color: var(--ink); border-radius: var(--radius);
+  font-weight: 680; font-size: 1.0625rem; text-decoration: none; white-space: nowrap; transition: background-color 0.18s, transform 0.18s var(--out);
+}
+.btn:hover { background: var(--tape-hi); transform: translateY(-2px); }
+.btn:active { transform: translateY(1px); }
+.link { display: inline-flex; align-items: center; min-height: 3.5rem; font-weight: 600; text-underline-offset: 0.32em; text-decoration-thickness: 1.5px; }
+.link:hover { text-decoration-color: var(--tape); }
+
+/* Torn masking tape: the page's one label device, as on a car taped up for a 50/50 shot. */
+.tape {
+  background: var(--tape); color: var(--ink); font-weight: 680; font-size: var(--t-small); padding: 0.35rem 0.95rem; white-space: nowrap;
+  clip-path: polygon(0 0, 4px 14%, 1px 28%, 5px 44%, 2px 60%, 5px 78%, 1px 100%, calc(100% - 3px) 100%, 100% 82%, calc(100% - 5px) 64%, calc(100% - 1px) 48%, calc(100% - 4px) 30%, 100% 14%, calc(100% - 3px) 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
